@@ -1,0 +1,1001 @@
+{
+  "personal_info": {
+    "name": "Anubhav Raj",
+    "preferred_name": "Anubhav",
+    "roles": [
+      "Product Designer",
+      "UI/UX Designer",
+      "Design Engineer",
+      "Agentic AI Engineer",
+      "Full-Stack Developer"
+    ],
+    "headline": "Product Designer & Design Engineer bridging UX Research, Tokenized Design Systems, and Agentic AI",
+    "summary": "Product Designer and Design Engineer with 1+ years of experience shipping intuitive web and mobile products across quick-commerce, fintech, enterprise B2B SaaS, and agentic AI systems. Specializes in AI-accelerated UX research (synthesizing user interviews, clustering qualitative insights, and stress-testing journey flows), tokenized Figma design systems, and bridging design-to-code handoffs with strict WCAG 2.1 AA accessibility standards.",
+    "location": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "hometown": "Kolkata, India"
+    },
+    "contact": {
+      "email": "anubhav0427@gmail.com",
+      "secondary_email": "anubhav.raj.srivastav27@gmail.com",
+      "phone": "+91 6200107977",
+      "whatsapp": "+91 6200107977"
+    },
+    "links": {
+      "portfolio": "https://anubhavportfolio.vercel.app/",
+      "secondary_portfolio": "https://anubhx.github.io/",
+      "behance": "https://www.behance.net/anubhavraj1",
+      "behance_secondary": "https://www.behance.net/anubhax",
+      "linkedin": "https://www.linkedin.com/in/anubhx/",
+      "github": "https://github.com/Anubhx",
+      "medium": "https://medium.com/@anubhxv",
+      "twitter": "https://twitter.com/anubhavRaj0",
+      "resume_drive": "https://drive.google.com/file/d/1J47dTPjIljQP8FI9GnqwGgtPRLZBjl86/view?usp=sharing"
+    },
+    "hero_image": "https://raw.githubusercontent.com/Anubhx/Portfolio/main/portfolio/src/images/HeroImage.jpg"
+  },
+  "skills": {
+    "product_and_uiux": [
+      "Figma",
+      "FigJam",
+      "Hi-Fi Interactive Prototyping",
+      "Wireframing",
+      "Micro-interactions",
+      "User Flows",
+      "Information Architecture",
+      "Design-to-Code Handoff",
+      "Mobile Ergonomics",
+      "Adobe XD",
+      "Adobe Illustrator",
+      "Adobe Photoshop",
+      "Miro",
+      "Notion"
+    ],
+    "ux_research_and_ai": [
+      "User Discovery Interviews",
+      "AI-Assisted Research Synthesis (Gemini/Claude)",
+      "Usability Testing (Maze)",
+      "Affinity Mapping",
+      "Journey Mapping",
+      "Heuristic Audits (Jakob Nielsen 10)",
+      "WCAG 2.1 AA Audits",
+      "A/B Testing"
+    ],
+    "design_systems_and_standards": [
+      "Token-Based Design Systems",
+      "Component Libraries",
+      "W3C WCAG 2.1 AA/AAA Accessibility",
+      "Multi-tenant Enterprise UI",
+      "Dark/Light Mode Systems",
+      "Responsive Grid Scales",
+      "Developer Handoff Specs"
+    ],
+    "frontend_engineering": [
+      "React",
+      "Next.js 14/15/16 (App Router)",
+      "TypeScript",
+      "JavaScript (ES6+)",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "Styled Components",
+      "Recharts",
+      "Framer Motion",
+      "Bootstrap",
+      "Material UI"
+    ],
+    "mobile_development": [
+      "React Native",
+      "Expo (SDK 51-54)",
+      "Reanimated 4",
+      "Gorhom Bottom Sheet",
+      "Android Studio",
+      "Java",
+      "Mobile Gestures"
+    ],
+    "agentic_ai_and_ml": [
+      "LangGraph State Machines",
+      "Multi-Agent Orchestration",
+      "Google Gemini 2.0 / 2.5 Flash Vision API",
+      "RAG (Retrieval Augmented Generation)",
+      "pgvector Embeddings",
+      "LLM-as-a-Judge Evaluation",
+      "Prompt Engineering",
+      "Llama 3.3 (Groq)"
+    ],
+    "backend_and_database": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Supabase (SSR & Auth)",
+      "Neon DB Serverless",
+      "SQLite (Offline-First)",
+      "MySQL",
+      "Redis Queues",
+      "Node.js",
+      "Express.js"
+    ],
+    "devops_and_tools": [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Vercel",
+      "Netlify",
+      "Playwright Serverless",
+      "EAS (Expo Application Services)",
+      "Jira"
+    ]
+  },
+  "experiences": [
+    {
+      "id": "ltimindtree",
+      "company": "LTIMindtree",
+      "role": "UI/UX Designer & Software Engineer (Graduate Engineer Trainee)",
+      "location": "Bengaluru, India",
+      "date": "Jun 2025 – Present",
+      "current": true,
+      "logo": "https://images.seeklogo.com/logo-png/61/1/ltimindtree-logo-png_seeklogo-613672.png",
+      "description": "Lead interaction design across 4 enterprise product domains (Fintech, HR Tech, Insurance, and AI/ML Tooling), translating complex and ambiguous business requirements into intuitive interaction flows, wireframes, and production-grade Figma prototypes. Standardized a centralized enterprise design system with WCAG 2.1 AA accessibility governance, and completed real-time cloud and backend engineering training.",
+      "achievements": [
+        "Lead interaction design across 4 enterprise domains (Fintech, HR Tech, Insurance, AI tooling), translating ambiguous business requirements into intuitive user flows, wireframes, and interactive Figma prototypes.",
+        "Streamlined UX research workflows using AI-assisted synthesis on qualitative feedback and support tickets, cutting discovery turnaround by 40% while preserving nuanced user sentiment.",
+        "Architected a centralized token-based design system in Figma and audited shipped UIs against WCAG 2.1 AA, reducing design-to-engineering handoff revisions by 35%.",
+        "Mastered real-time enterprise full-stack development, PostgreSQL database management, Java, and Microsoft Azure cloud architecture."
+      ],
+      "skills": [
+        "UI/UX Design",
+        "Design Systems",
+        "WCAG 2.1 AA",
+        "React",
+        "Next.js",
+        "PostgreSQL",
+        "Java",
+        "Microsoft Azure",
+        "Cross-functional Collaboration"
+      ]
+    },
+    {
+      "id": "ecstasia",
+      "company": "Ecstasia Event Platform",
+      "role": "Lead UI/UX Designer",
+      "location": "Kolkata, India",
+      "date": "Jan 2025 – Mar 2025",
+      "current": false,
+      "logo": "https://raw.githubusercontent.com/Anubhx/Portfolio/main/portfolio/src/images/uem_logo.png",
+      "description": "Directed a 4-person design team from initial user research and journey mapping to high-fidelity Figma prototypes for a campus and cultural festival event platform serving 1,000+ active attendees.",
+      "achievements": [
+        "Directed a 4-person design team from initial user research and journey mapping to high-fidelity Figma prototypes for an event platform serving 1,000+ active attendees.",
+        "Prototyped and validated mobile ticketing flows through moderated usability testing, simplifying registration to under 45 seconds while pairing with frontend engineers on responsive design tokens.",
+        "Coded select frontend components alongside engineers under tight live production deadlines, closing traditional design-to-development handoff gaps."
+      ],
+      "skills": [
+        "Figma",
+        "Design Leadership",
+        "User Research",
+        "Usability Testing",
+        "Design Tokens",
+        "Frontend Handoff"
+      ]
+    },
+    {
+      "id": "vedantu",
+      "company": "Vedantu",
+      "role": "Web Developer Intern (UI/UX Intern)",
+      "location": "Remote / Bengaluru, India",
+      "date": "Jan 2023 – Jun 2023",
+      "current": false,
+      "logo": "https://yt3.ggpht.com/a/AATXAJyMa1Do0gFwcjdCWGAOMekO0n6n6tcxO1EvDQ=s900-c-k-c0xffffffff-no-rj-mo",
+      "description": "Collaborated with core engineering teams to improve website responsiveness, accessibility, and user engagement through interactive micro-animations and intuitive wireframes.",
+      "achievements": [
+        "Enhanced website functionality and UI/UX using JavaScript, CSS3, and HTML5, creating smooth micro-animations and responsive components.",
+        "Designed wireframes and mockups for educational content modules, boosting user navigation clarity and student retention.",
+        "Demonstrated strong adaptability, agile team collaboration, and adherence to modern web standards."
+      ],
+      "skills": [
+        "UI/UX Design",
+        "JavaScript",
+        "CSS3",
+        "HTML5",
+        "Wireframing",
+        "Animation"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "uem-btech",
+      "institution": "University of Engineering & Management (UEM), Kolkata",
+      "degree": "Bachelor of Technology (B.Tech)",
+      "field_of_study": "Computer Science & Engineering",
+      "grade": "8.07 / 10 CGPA",
+      "date": "Oct 2021 – Sep 2025",
+      "location": "Kolkata, India",
+      "logo": "https://raw.githubusercontent.com/Anubhx/Portfolio/main/portfolio/src/images/uem_logo.png",
+      "coursework": [
+        "Data Structures and Algorithms",
+        "Structured and Object-Oriented Programming (Java/C++)",
+        "Web Technologies",
+        "Software Engineering",
+        "Database Management Systems (DBMS)",
+        "Operating Systems",
+        "Computer Networks"
+      ],
+      "description": "Graduated with a Bachelor of Technology in Computer Science & Engineering with an 8.07 CGPA. Built strong foundations in software engineering, distributed systems, human-computer interaction, and full-stack software development."
+    },
+    {
+      "id": "ss-govt-school",
+      "institution": "S.S. Govt. School, Muzaffarpur",
+      "degree": "BSEB (Class XII)",
+      "field_of_study": "Science (Physics, Chemistry, Mathematics)",
+      "grade": "70.2%",
+      "date": "Apr 2019 – Apr 2021",
+      "location": "Muzaffarpur, Bihar, India",
+      "logo": "https://raw.githubusercontent.com/Anubhx/Portfolio/main/portfolio/src/images/school1.png",
+      "description": "Completed Senior Secondary High School education with a focus on Mathematics and Physical Sciences."
+    },
+    {
+      "id": "asian-school",
+      "institution": "Asian School, Muzaffarpur",
+      "degree": "CBSE (Class X)",
+      "field_of_study": "Science with Computer Science",
+      "grade": "75.3%",
+      "date": "Apr 2017 – Apr 2019",
+      "location": "Muzaffarpur, Bihar, India",
+      "logo": "https://raw.githubusercontent.com/Anubhx/Portfolio/main/portfolio/src/images/school2.png",
+      "description": "Completed Secondary School education with distinction in Science and Computer Fundamentals."
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Advanced Certificate in UI/UX with Agentic AI",
+      "issuer": "IIT Madras Pravartak",
+      "date": "Feb 2026 – Present (In Progress)",
+      "status": "In Progress",
+      "credential_url": "",
+      "skills": ["UI/UX Architecture", "Agentic AI Integration", "Design Systems", "AI User Workflows"]
+    },
+    {
+      "title": "Google UX Design Professional Certificate",
+      "issuer": "Google (Coursera)",
+      "date": "2023",
+      "status": "Completed",
+      "credential_url": "https://www.coursera.org/account/accomplishments/specialization/certificate/google-ux-design",
+      "skills": ["UX Research", "Figma", "Wireframing", "Prototyping", "Usability Testing", "Accessibility"]
+    },
+    {
+      "title": "IBM Data Science Specialization Certificate",
+      "issuer": "IBM (Coursera)",
+      "date": "2023",
+      "status": "Completed",
+      "credential_url": "https://www.coursera.org/",
+      "skills": ["Data Science", "Python", "Data Analysis", "Machine Learning Fundamentals"]
+    },
+    {
+      "title": "UI/UX & Creative Design Pro Course",
+      "issuer": "MyCaptain",
+      "date": "2022",
+      "status": "Completed",
+      "credential_url": "",
+      "skills": ["User Experience Design", "Visual Design", "Design Thinking"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "stylesphere-nexus",
+      "title": "StyleSphere Nexus (vendor3)",
+      "subtitle": "Enterprise B2B Dual-Portal Vendor Management & Document Verification System",
+      "category": "web app",
+      "tier": "Tier 1 (Flagship)",
+      "date": "Jan 2026 – Feb 2026",
+      "status": "Completed",
+      "role": "Lead Product Designer & Design Engineer",
+      "description": "Architected an enterprise dual-portal vendor management platform (Vendor Onboarding Portal vs. Admin Command Center) built with Next.js 15 and React 19, compressing vendor onboarding cycle times from 14 days to under 48 hours for global supplier networks. Engineered embedded document verification inside the Vendor Details view, allowing procurement executives to audit licenses and tax compliance side-by-side with zero context-switching, backed by Recharts analytics and automated toast notifications.",
+      "highlights": [
+        "Architected an enterprise vendor management platform using Next.js 15, React 19, and TypeScript, streamlining onboarding from 14 days to under 48 hours for global supplier networks.",
+        "Engineered an embedded AI document verification workflow, enabling procurement executives to audit licenses and tax compliance side-by-side with zero context-switching.",
+        "Designed and developed role-separated Vendor and Admin command portals featuring real-time compliance audit logging, Recharts analytics, and automated approval notifications."
+      ],
+      "tags": [
+        "Next.js 15",
+        "React 19",
+        "TypeScript",
+        "Recharts",
+        "Tailwind CSS",
+        "Lucide React",
+        "B2B SaaS",
+        "Design Systems",
+        "Enterprise Portal"
+      ],
+      "image": "https://raw.githubusercontent.com/Anubhx/vendor3/main/public/preview.png",
+      "links": {
+        "github": "https://github.com/Anubhx/vendor3",
+        "live_url": "https://github.com/Anubhx/vendor3",
+        "behance": ""
+      }
+    },
+    {
+      "id": "critique-ai",
+      "title": "CritiqueAI",
+      "subtitle": "Automated AI UX & Accessibility Audit Engine with Gemini Flash Vision",
+      "category": "web app",
+      "tier": "Tier 1 (Flagship)",
+      "date": "Dec 2025 – Jan 2026",
+      "status": "Live",
+      "role": "AI Product Designer & Frontend Engineer",
+      "description": "Engineered an automated design evaluation platform with Next.js 14, serverless Playwright screenshot capture, and Google Gemini 2.5 Flash Vision that audits live web URLs against Jakob Nielsen's 10 Usability Heuristics and WCAG 2.1 AA accessibility standards in under 4.5 seconds. Outputs severity-ranked issue cards (Critical to Low) featuring visual contrast badges and copyable CSS/ARIA remediation snippets.",
+      "highlights": [
+        "Developed an automated UX/accessibility audit engine with Next.js 14, serverless Playwright screenshot capture, and Gemini 2.5 Flash Vision, evaluating live URLs against Nielsen's 10 Heuristics and WCAG 2.1 AA.",
+        "Optimized headless rendering on Vercel serverless using @sparticuz/chromium-min, reducing full-page visual capture latency to under 4.5 seconds.",
+        "Implemented a fault-tolerant multi-key rotation mechanism for Gemini API, ensuring 99.9% uptime during high-volume concurrent visual audits."
+      ],
+      "tags": [
+        "Next.js 14",
+        "Google Gemini 2.5 Flash Vision",
+        "Playwright",
+        "Nielsen 10 Heuristics",
+        "WCAG 2.1 AA",
+        "Tailwind CSS",
+        "TypeScript",
+        "Vercel Serverless"
+      ],
+      "image": "https://raw.githubusercontent.com/Anubhx/CritiqueAI/main/public/og-image.png",
+      "links": {
+        "github": "https://github.com/Anubhx/CritiqueAI",
+        "live_url": "https://critiqueai.vercel.app",
+        "behance": ""
+      }
+    },
+    {
+      "id": "sprintmart-shared-cart",
+      "title": "SprintMart — Collaborative Quick Commerce & Shared Cart",
+      "subtitle": "28+ Screen Native UX Case Study for Synchronized Grocery Delivery",
+      "category": "design",
+      "tier": "Tier 1 (Flagship)",
+      "date": "Nov 2025 – Dec 2025",
+      "status": "Case Study",
+      "role": "Lead Product & Interaction Designer",
+      "description": "Comprehensive native mobile UX case study solving social awkwardness and financial friction in shared household quick commerce. Designed an end-to-end collaborative grocery cart across 28+ native screens featuring a dual-payment UX model ('Admin Pays' vs. 'Each Pays Own'), synchronized 10-minute checkout windows, per-person budget caps, and duplicate-item collision alerts.",
+      "highlights": [
+        "Designed an end-to-end collaborative grocery cart across 28+ native screens, architecting a dual-payment UX model ('Admin Pays' vs. 'Each Pays Own'), synchronized 10-minute checkout windows, and duplicate-item alerts.",
+        "Accelerated qualitative discovery by utilizing AI prompting pipelines on 8 flatmate interview transcripts, isolating unspoken financial awkwardness and establishing a strict 5-hue token design system.",
+        "Constructed a high-fidelity 37-frame prototype covering living room QR invite codes, real-time avatar cart sync, over-cap approval locks, and delivery gate protocols."
+      ],
+      "tags": [
+        "Figma",
+        "FigJam",
+        "Quick Commerce",
+        "AI Research Synthesis",
+        "Token Design System",
+        "Mobile Ergonomics",
+        "User Journey Mapping"
+      ],
+      "image": "https://mir-s3-cdn-cf.behance.net/projects/404/256906947.png",
+      "links": {
+        "github": "",
+        "live_url": "https://www.behance.net/gallery/256906947/Sprint-Mart",
+        "behance": "https://www.behance.net/gallery/256906947/Sprint-Mart"
+      }
+    },
+    {
+      "id": "flow-wise",
+      "title": "FlowWise",
+      "subtitle": "Agent-Powered Offline-First Personal Finance Mobile App",
+      "category": "android app",
+      "tier": "Tier 1 (Flagship)",
+      "date": "Aug 2025 – Oct 2025",
+      "status": "Production Ready",
+      "role": "Product Designer & Mobile Engineer",
+      "description": "Shipped a cross-platform mobile fintech application built with React Native (Expo SDK 54) and TypeScript, featuring a tokenized mobile design system tailored for single-handed ergonomics and dark-mode contrast. Powered by an offline-first SQLite database with Zustand synchronization, delivering 60fps micro-interactions with Reanimated 4 and Gorhom Bottom Sheet alongside contextual Gemini AI spending nudges.",
+      "highlights": [
+        "Developed a cross-platform personal finance mobile app (FlowWise) using React Native 0.81, Expo SDK 54, and TypeScript, delivering 60fps gesture interactions with Reanimated 4 and Gorhom Bottom Sheet.",
+        "Architected an offline-first SQLite database layer with Zustand state synchronization, ensuring instant local query response times and zero offline data loss.",
+        "Designed the UX interaction model for surfacing Gemini AI-generated financial insights, converting raw transaction clusters into readable monthly spending nudges."
+      ],
+      "tags": [
+        "React Native",
+        "Expo SDK 54",
+        "TypeScript",
+        "SQLite",
+        "Reanimated 4",
+        "Gorhom Bottom Sheet",
+        "Google Gemini AI",
+        "Zustand",
+        "Mobile UX"
+      ],
+      "image": "https://mir-s3-cdn-cf.behance.net/projects/404/247562999.png",
+      "links": {
+        "github": "https://github.com/Anubhx/flow-wise",
+        "live_url": "https://www.behance.net/gallery/247562999/Flow-Wise-Case-Study",
+        "behance": "https://www.behance.net/gallery/247562999/Flow-Wise-Case-Study"
+      }
+    },
+    {
+      "id": "company-lens",
+      "title": "CompanyLens + BlackBox",
+      "subtitle": "Multi-Agent Startup Due Diligence & Automated Evals Framework",
+      "category": "web app",
+      "tier": "Tier 1 (Flagship)",
+      "date": "Jan 2026 – Feb 2026",
+      "status": "Completed",
+      "role": "Agentic AI Engineer & Full-Stack Developer",
+      "description": "Engineered an enterprise multi-agent due diligence system using FastAPI, LangGraph, and Google Gemini 2.0 that analyzes legal liabilities, financial metrics, and repository code telemetry in parallel to generate comprehensive audit dossiers in under 60 seconds. Paired with the 'BlackBox' evaluation framework running automated LLM-as-a-judge tests over a 30+ golden test case dataset.",
+      "highlights": [
+        "Engineered a multi-agent due diligence system (CompanyLens) using FastAPI, LangGraph, and Gemini 2.0, analyzing legal, financial, and code telemetry in parallel to generate comprehensive audits in <60 seconds.",
+        "Architected the 'BlackBox' evaluation & reliability framework, running automated LLM-as-a-judge tests over a 30+ case golden dataset with zero-overhead background trace flight-recording.",
+        "Implemented real-time SSE streaming to visualize agent node execution graphs on the Next.js frontend."
+      ],
+      "tags": [
+        "FastAPI",
+        "LangGraph",
+        "Next.js",
+        "Google Gemini 2.0",
+        "Supabase",
+        "LLM-as-a-Judge",
+        "Multi-Agent",
+        "Python"
+      ],
+      "image": "https://raw.githubusercontent.com/Anubhx/CompanyLens/main/preview.png",
+      "links": {
+        "github": "https://github.com/Anubhx/CompanyLens",
+        "live_url": "https://github.com/Anubhx/CompanyLens",
+        "behance": ""
+      }
+    },
+    {
+      "id": "lex-ai",
+      "title": "LexAI",
+      "subtitle": "Production Legal Contract Risk Analyzer with Hybrid RAG & pgvector",
+      "category": "web app",
+      "tier": "Tier 1 (Flagship)",
+      "date": "Nov 2025 – Dec 2025",
+      "status": "Completed",
+      "role": "Full-Stack AI Engineer",
+      "description": "Built a production-grade legal contract risk analyzer using Next.js 16, Supabase pgvector, and Google Gemini that automates exposure detection across 40+ clause types in under 60 seconds. Employs a hybrid RAG pipeline with semantic chunking and chunk reranking to achieve 98% accuracy in identifying non-standard liability, indemnification, and termination conditions.",
+      "highlights": [
+        "Built a production-grade contract analyzer (LexAI) using Next.js 16, Supabase pgvector, and Google Gemini, automating risk detection across 40+ clause types in under 60 seconds.",
+        "Implemented a hybrid RAG retrieval pipeline with semantic chunking and chunk reranking, achieving 98% accuracy in identifying non-standard liability and indemnification clauses.",
+        "Integrated Clerk authentication and document PDF visual viewers with highlighted risk score overlays."
+      ],
+      "tags": [
+        "Next.js 16",
+        "Google Gemini 2.0",
+        "RAG",
+        "Supabase pgvector",
+        "Clerk Auth",
+        "TypeScript",
+        "Legal Tech"
+      ],
+      "image": "https://raw.githubusercontent.com/Anubhx/Lex-AI/main/preview.png",
+      "links": {
+        "github": "https://github.com/Anubhx/Lex-AI",
+        "live_url": "https://github.com/Anubhx/Lex-AI",
+        "behance": ""
+      }
+    },
+    {
+      "id": "querion",
+      "title": "Querion",
+      "subtitle": "Natural Language Text-to-SQL Analytics Platform with Groq & Llama 3.3",
+      "category": "web app",
+      "tier": "Tier 1 (Flagship)",
+      "date": "Dec 2025 – Jan 2026",
+      "status": "Completed",
+      "role": "AI Engineer & Full-Stack Developer",
+      "description": "Engineered a conversational business intelligence platform using Next.js 16, FastAPI, and Llama 3.3 (hosted on Groq) that translates conversational English queries into optimized PostgreSQL queries in under 300ms. Features live schema introspection, SQL safety validation against destructive mutations, and dynamic chart generation.",
+      "highlights": [
+        "Engineered a natural language data analysis platform (Querion) using Next.js 16, FastAPI, and Llama 3.3 (Groq), converting plain-English queries into optimized PostgreSQL queries in <300ms.",
+        "Implemented an interactive data exploration dashboard with dynamic schema introspection, automatic chart generation, and SQL injection safety validation.",
+        "Built instant schema diagram visualizers with interactive query execution timelines."
+      ],
+      "tags": [
+        "Next.js 16",
+        "FastAPI",
+        "Groq",
+        "Llama 3.3",
+        "Text-to-SQL",
+        "PostgreSQL",
+        "Chart.js",
+        "Tailwind CSS"
+      ],
+      "image": "https://raw.githubusercontent.com/Anubhx/Querion/main/preview.png",
+      "links": {
+        "github": "https://github.com/Anubhx/Querion",
+        "live_url": "https://github.com/Anubhx/Querion",
+        "behance": ""
+      }
+    },
+    {
+      "id": "zomato-group-order",
+      "title": "Zomato Group Order",
+      "subtitle": "Multi-Restaurant Group Ordering & Split Billing UX Case Study",
+      "category": "design",
+      "tier": "Tier 1 (Flagship)",
+      "date": "May 2025 – Jun 2025",
+      "status": "Case Study",
+      "role": "Product & Interaction Designer",
+      "description": "Executed independent end-to-end UX research (5 discovery interviews, affinity mapping, journey mapping) to eliminate social friction and awkwardness in group food ordering. Designed 22 responsive mobile screens with admin-locked split payments and per-person budget caps, validated across 2 rounds of unmoderated testing on Maze.",
+      "highlights": [
+        "Ran independent end-to-end UX research (5 user interviews, affinity mapping, journey mapping) and designed 22 screens across 3 interaction flows.",
+        "Designed a per-person budget system and an admin-locked 'each pays own' payment flow to remove group-payment friction.",
+        "Raised task success from 83% to 96% and cut coordination time from 25 to 9 minutes, validated across 2 rounds of Maze usability testing."
+      ],
+      "tags": [
+        "Figma",
+        "FigJam",
+        "Maze Usability Testing",
+        "Affinity Mapping",
+        "User Research",
+        "Interaction Design"
+      ],
+      "image": "https://mir-s3-cdn-cf.behance.net/projects/404/250727725.png",
+      "links": {
+        "github": "",
+        "live_url": "https://www.behance.net/gallery/250727725/Zomato-Group-Order",
+        "behance": "https://www.behance.net/gallery/250727725/Zomato-Group-Order"
+      }
+    },
+    {
+      "id": "kuber-finance-agent",
+      "title": "Kuber AI (FinanceAgent)",
+      "subtitle": "Multi-Agent Financial Advisory & Multi-Pass Statement Extraction",
+      "category": "web app",
+      "tier": "Tier 1 (Flagship)",
+      "date": "Oct 2025 – Nov 2025",
+      "status": "Completed",
+      "role": "Agentic AI Engineer",
+      "description": "Built a multi-agent financial advisory platform combining FastAPI, LangGraph, and Google Gemini API. Features multi-pass statement parsing from PDF bank statements, automated portfolio health scoring, and dynamic memory retrieval via Mem0 and Pinecone vector stores.",
+      "highlights": [
+        "Engineered a multi-pass document parsing pipeline extracting messy PDF bank statements into clean JSON with 97% transaction accuracy.",
+        "Orchestrated 3 autonomous LangGraph agents (Auditor, Planner, Market Strategist) to recommend tailored asset allocations.",
+        "Integrated Mem0 and Pinecone for contextual memory across multiple advisory conversations."
+      ],
+      "tags": [
+        "FastAPI",
+        "LangGraph",
+        "Google Gemini API",
+        "Mem0",
+        "Pinecone",
+        "Next.js",
+        "Fintech AI"
+      ],
+      "image": "https://raw.githubusercontent.com/Anubhx/FinanceAgent/main/preview.png",
+      "links": {
+        "github": "https://github.com/Anubhx/FinanceAgent",
+        "live_url": "https://github.com/Anubhx/FinanceAgent",
+        "behance": ""
+      }
+    },
+    {
+      "id": "hireloop",
+      "title": "HireLoop",
+      "subtitle": "Two-Sided Stateful Agentic Recruitment & Screening Engine",
+      "category": "web app",
+      "tier": "Tier 1 (Flagship)",
+      "date": "Nov 2025 – Dec 2025",
+      "status": "Completed",
+      "role": "Agentic AI Developer",
+      "description": "Engineered a dual-sided stateful recruitment agent platform that connects job seekers and corporate recruiters through autonomous matching agents. Utilizes LangGraph workflows with human-in-the-loop review checkpoints, semantic resume parsing, and automated interview scheduling.",
+      "highlights": [
+        "Built two-sided stateful Seeker and Recruiter agents with human-in-the-loop checkpoint gates using LangGraph.",
+        "Implemented semantic vector search matching candidate skill profiles to live job descriptions.",
+        "Structured automated follow-up scheduling with customizable outreach templates."
+      ],
+      "tags": [
+        "Next.js 14",
+        "FastAPI",
+        "LangGraph",
+        "SQLite",
+        "Python",
+        "Semantic Search",
+        "HR Tech"
+      ],
+      "image": "https://raw.githubusercontent.com/Anubhx/Hireloop/main/preview.png",
+      "links": {
+        "github": "https://github.com/Anubhx/Hireloop",
+        "live_url": "https://github.com/Anubhx/Hireloop",
+        "behance": ""
+      }
+    },
+    {
+      "id": "briefmail",
+      "title": "BriefMail",
+      "subtitle": "Intelligent Email Triage & Automated Kanban Workflow Engine",
+      "category": "web app",
+      "tier": "Tier 2 (Core Showcase)",
+      "date": "Sep 2025 – Oct 2025",
+      "status": "Completed",
+      "role": "Full-Stack Engineer",
+      "description": "High-throughput inbox triage and productivity platform built with Next.js 15, Redis queues, and Supabase SSR. Summarizes incoming email threads, classifies urgency into priority matrices, and converts action items directly into an interactive DnD Kit Kanban board.",
+      "highlights": [
+        "Engineered background worker queues with Redis and n8n to ingest and summarize emails in real-time.",
+        "Integrated Clerk authentication and Supabase SSR for zero-flicker session management.",
+        "Built an interactive drag-and-drop task board with @dnd-kit/core to manage converted email action items."
+      ],
+      "tags": [
+        "Next.js 15",
+        "Redis",
+        "Supabase SSR",
+        "Clerk",
+        "n8n Workflows",
+        "DnD Kit",
+        "Tailwind CSS"
+      ],
+      "image": "https://raw.githubusercontent.com/Anubhx/BriefMail/main/preview.png",
+      "links": {
+        "github": "https://github.com/Anubhx/BriefMail",
+        "live_url": "https://github.com/Anubhx/BriefMail",
+        "behance": ""
+      }
+    },
+    {
+      "id": "contrast",
+      "title": "Contrast",
+      "subtitle": "Live Web Accessibility & Color Contrast Compliance Auditor",
+      "category": "web app",
+      "tier": "Tier 2 (Core Showcase)",
+      "date": "Oct 2025",
+      "status": "Completed",
+      "role": "Design Engineer",
+      "description": "Accessibility and design quality tool that evaluates live web pages for WCAG 2.1 AA/AAA color contrast ratios, font size readability, and touch-target compliance. Computes automated scores and provides instant copy-paste CSS remediations.",
+      "highlights": [
+        "Calculated precise WCAG 2.1 and APCA contrast ratios across light and dark theme variations.",
+        "Generated downloadable compliance audit certificates for design system teams.",
+        "Provided live interactive color sliders to immediately test and fix failing contrast pairs."
+      ],
+      "tags": [
+        "Next.js",
+        "Accessibility",
+        "WCAG 2.1 AA",
+        "APCA Contrast",
+        "Design Systems",
+        "CSS Tools"
+      ],
+      "image": "https://raw.githubusercontent.com/Anubhx/Contrast/main/preview.png",
+      "links": {
+        "github": "https://github.com/Anubhx/Contrast",
+        "live_url": "https://github.com/Anubhx/Contrast",
+        "behance": ""
+      }
+    },
+    {
+      "id": "clarity",
+      "title": "Clarity",
+      "subtitle": "Multi-RAG Design Research & Contradiction Detection Assistant",
+      "category": "web app",
+      "tier": "Tier 2 (Core Showcase)",
+      "date": "Aug 2025",
+      "status": "Completed",
+      "role": "AI Product Designer & Engineer",
+      "description": "Design research copilot leveraging hybrid Multi-RAG (combining DeepSeek and Gemini) over qualitative transcripts and user interview recordings. Extracts key pain points, flags contradictory feedback across participant cohorts, and produces cited affinity diagrams.",
+      "highlights": [
+        "Built a dual-model RAG pipeline cross-verifying insights between DeepSeek and Gemini.",
+        "Designed citation highlight overlays linking AI synthesis directly back to timestamped transcript excerpts.",
+        "Saved UX researchers 8+ hours per project in affinity clustering and synthesis."
+      ],
+      "tags": [
+        "Next.js 14",
+        "Multi-RAG",
+        "DeepSeek",
+        "Google Gemini",
+        "pgvector",
+        "Design Research"
+      ],
+      "image": "https://raw.githubusercontent.com/Anubhx/Clarity/main/preview.png",
+      "links": {
+        "github": "https://github.com/Anubhx/Clarity",
+        "live_url": "https://github.com/Anubhx/Clarity",
+        "behance": ""
+      }
+    },
+    {
+      "id": "brainbridge",
+      "title": "BrainBridge",
+      "subtitle": "Offline-First PWA Second Brain with Dexie IndexedDB & Notion Sync",
+      "category": "web app",
+      "tier": "Tier 2 (Core Showcase)",
+      "date": "Jul 2025",
+      "status": "Completed",
+      "role": "Design Engineer & Frontend Developer",
+      "description": "Offline-first Progressive Web Application (PWA) designed for instant thought capture with a signature monospace/sans visual hierarchy. Employs Dexie.js (IndexedDB) for zero-latency local operations and offers bi-directional cloud synchronization with Notion databases.",
+      "highlights": [
+        "Engineered an offline-first PWA with sub-10ms capture speeds using Dexie.js and IndexedDB.",
+        "Designed an ultra-clean monospace and sans visual hierarchy focused on rapid keyboard navigation.",
+        "Implemented bi-directional background synchronization with the Notion API."
+      ],
+      "tags": [
+        "Next.js",
+        "PWA",
+        "Dexie.js",
+        "IndexedDB",
+        "Notion API",
+        "Productivity",
+        "Tailwind CSS"
+      ],
+      "image": "https://raw.githubusercontent.com/Anubhx/BrainBridge/main/preview.png",
+      "links": {
+        "github": "https://github.com/Anubhx/BrainBridge",
+        "live_url": "https://github.com/Anubhx/BrainBridge",
+        "behance": ""
+      }
+    },
+    {
+      "id": "smart-ats-analyzer",
+      "title": "Smart ATS Analyzer",
+      "subtitle": "Automated Resume Evaluation & Keyword Matcher with Google Gemini",
+      "category": "web app",
+      "tier": "Tier 2 (Core Showcase)",
+      "date": "Jul 2024",
+      "status": "Live",
+      "role": "Full-Stack AI Developer",
+      "description": "Automated resume evaluation tool engineered for comprehensive resume audits and job description keyword matching using Google Gemini Pro. Features a Streamlit interface, PDF text extraction, percentage match scoring, missing keyword detection, and secure API key management.",
+      "highlights": [
+        "Built an automated resume evaluation tool comparing resumes to job descriptions using Google Gemini Pro.",
+        "Implemented PDF extraction via PyPDF2 and formatted automated evaluation reports.",
+        "Deployed live on Streamlit Cloud serving hundreds of job seekers."
+      ],
+      "tags": [
+        "Python",
+        "Streamlit",
+        "Google Gemini Pro",
+        "PyPDF2",
+        "FPDF",
+        "dotenv",
+        "ATS Optimization"
+      ],
+      "image": "https://github.com/Anubhx/Smart-ATS-Analyzer/raw/main/image01.png?raw=true",
+      "links": {
+        "github": "https://github.com/Anubhx/Smart-ATS-Analyzer",
+        "live_url": "https://smart-ats-analyzer-by-anubhav.streamlit.app/",
+        "behance": ""
+      }
+    },
+    {
+      "id": "propertypal-airbnb-clone",
+      "title": "PropertyPal (AirBnB Mobile Clone)",
+      "subtitle": "Cross-Platform Property Rental Mobile App with Clerk & Maps Clustering",
+      "category": "android app",
+      "tier": "Tier 2 (Core Showcase)",
+      "date": "Apr 2024 – Jul 2024",
+      "status": "Completed",
+      "role": "Mobile Engineer & UI Designer",
+      "description": "Mobile application replicating Airbnb's core discovery and booking workflows using React Native and Expo. Integrates Clerk for OAuth authentication, Google Maps with dynamic pin clustering, Reanimated gesture sheets, and a responsive listing detail layout.",
+      "highlights": [
+        "Built a full mobile rental app in React Native and Expo mimicking Airbnb core user journeys.",
+        "Integrated Clerk OAuth authentication and session management.",
+        "Engineered smooth interactive map exploration with dynamic pin clustering and animated cards."
+      ],
+      "tags": [
+        "React Native",
+        "Expo SDK 51",
+        "TypeScript",
+        "Clerk Auth",
+        "Google Maps Clustering",
+        "Reanimated",
+        "Mobile App"
+      ],
+      "image": "https://github.com/Anubhx/AirBnB-Clone-using-React-Native-and-Expo-/blob/main/screenshots/PIC01.png?raw=true",
+      "links": {
+        "github": "https://github.com/Anubhx/AirBnB-Clone-using-React-Native-and-Expo-",
+        "live_url": "https://github.com/Anubhx/AirBnB-Clone-using-React-Native-and-Expo-",
+        "behance": ""
+      }
+    },
+    {
+      "id": "praxis-interviewbit",
+      "title": "Praxis (InterviewBit)",
+      "subtitle": "Interactive AI Mock Interview Simulator with WebRTC & Drizzle ORM",
+      "category": "web app",
+      "tier": "Tier 2 (Core Showcase)",
+      "date": "Aug 2024 – Sep 2024",
+      "status": "Completed",
+      "role": "Full-Stack AI Developer",
+      "description": "Interactive technical and behavioral interview preparation platform built with Next.js 14, Google Gemini API, WebRTC audio/video capture, Drizzle ORM, and Neon Serverless PostgreSQL. Features real-time speech evaluation, code execution feedback, and automated performance debriefs.",
+      "highlights": [
+        "Built real-time audio and video capture pipelines using WebRTC for mock interview simulation.",
+        "Engineered multi-category evaluation rubrics powered by Google Gemini API.",
+        "Implemented serverless persistence with Drizzle ORM and Neon DB."
+      ],
+      "tags": [
+        "Next.js 14",
+        "Google Gemini API",
+        "WebRTC",
+        "Drizzle ORM",
+        "Neon PostgreSQL",
+        "Tailwind CSS",
+        "EdTech AI"
+      ],
+      "image": "https://raw.githubusercontent.com/Anubhx/InterviewBit/main/preview.png",
+      "links": {
+        "github": "https://github.com/Anubhx/InterviewBit",
+        "live_url": "https://github.com/Anubhx/InterviewBit",
+        "behance": ""
+      }
+    },
+    {
+      "id": "language-talk",
+      "title": "Language Talk — Language Learning App Case Study",
+      "subtitle": "AI-Powered Adaptive Language Acquisition Mobile UX Case Study",
+      "category": "design",
+      "tier": "Tier 2 (Core Showcase)",
+      "date": "Apr 2023 – May 2023",
+      "status": "Case Study",
+      "role": "UI/UX Designer",
+      "description": "Conceptualized and designed LanguageTalk, an intuitive language learning mobile app equipped with AI-driven features for grammar and pronunciation correction. Showcases user research, empathetic persona development, interactive Figma prototypes, and organized Notion design documentation.",
+      "highlights": [
+        "Designed an AI-assisted language learning app with real-time pronunciation and grammar feedback.",
+        "Created high-fidelity Figma prototypes with gamified progression loops and daily streaks.",
+        "Documented entire design process from affinity mapping to design handoff in Notion."
+      ],
+      "tags": [
+        "Figma",
+        "FigJam",
+        "Miro",
+        "Notion",
+        "UI/UX Design",
+        "Wireframing",
+        "Case Study"
+      ],
+      "image": "https://raw.githubusercontent.com/Anubhx/Portfolio/main/portfolio/src/images/language_talk.png",
+      "links": {
+        "github": "",
+        "live_url": "https://www.behance.net/gallery/167171313/Language-Talk-(-Language-learning-App-)-Case-Study",
+        "behance": "https://www.behance.net/gallery/167171313/Language-Talk-(-Language-learning-App-)-Case-Study"
+      }
+    },
+    {
+      "id": "virtustore-ar",
+      "title": "VirtuStore — Augmented Reality Shopping App",
+      "subtitle": "Immersive AR Furniture Placement & Spatial Retail Case Study",
+      "category": "design",
+      "tier": "Tier 2 (Core Showcase)",
+      "date": "Oct 2023",
+      "status": "Case Study",
+      "role": "UI/UX & AR Interaction Designer",
+      "description": "Designed VirtuStore, an augmented reality shopping mobile app enabling customers to virtually place 3D furniture models into their living spaces before making purchasing decisions. Features spatial dimensions checking, AR room scanning, and in-store navigation.",
+      "highlights": [
+        "Designed spatial AR UI patterns for true-to-scale 3D product visualization in residential rooms.",
+        "Developed an in-store AR check feature that allows users to virtually navigate aisles and locate products.",
+        "Constructed intuitive bottom sheets and camera overlays in Figma."
+      ],
+      "tags": [
+        "Figma",
+        "FigJam",
+        "AR UX",
+        "Spatial Design",
+        "Miro",
+        "Wireframing",
+        "E-Commerce"
+      ],
+      "image": "https://mir-s3-cdn-cf.behance.net/projects/404/68fabb168030969.Y3JvcCw0MzIwLDMzNzksMCww.png",
+      "links": {
+        "github": "",
+        "live_url": "https://www.behance.net/gallery/167171313/Language-Talk-(-Language-learning-App-)-Case-Study",
+        "behance": "https://www.behance.net/gallery/167171313/Language-Talk-(-Language-learning-App-)-Case-Study"
+      }
+    },
+    {
+      "id": "food-buddy",
+      "title": "Food Buddy — Food Delivery App",
+      "subtitle": "User-Centered Food Ordering Mobile App for Working Commuters",
+      "category": "design",
+      "tier": "Tier 3 (Foundational)",
+      "date": "2021 – 2022",
+      "status": "Case Study",
+      "role": "UI/UX Designer",
+      "description": "Conducted empathetic research interviews with working commuters to diagnose ordering friction during busy weekday routines. Wireframed and prototyped iterative mobile flows in Figma, converging on an ultra-simplified 3-tap checkout path with custom dietary filters.",
+      "highlights": [
+        "Interviewed working commuters and built empathy maps to surface ordering friction during busy weekday routines.",
+        "Wireframed and prototyped low- to high-fidelity flows across iterative design rounds in Figma.",
+        "Converged on a streamlined checkout path that eliminated redundant delivery instructions."
+      ],
+      "tags": [
+        "Figma",
+        "Miro",
+        "Notion",
+        "FigJam",
+        "UI/UX Design",
+        "Case Study",
+        "User Research"
+      ],
+      "image": "https://mir-s3-cdn-cf.behance.net/projects/404/124073915.png",
+      "links": {
+        "github": "",
+        "live_url": "https://www.behance.net/gallery/124073915/Food-Buddy-App-Design",
+        "behance": "https://www.behance.net/gallery/124073915/Food-Buddy-App-Design"
+      }
+    },
+    {
+      "id": "employeepro",
+      "title": "EmployeePro — Workforce Management System",
+      "subtitle": "Java Desktop Application for Attendance, Payroll & Workforce Tracking",
+      "category": "web app",
+      "tier": "Tier 3 (Foundational)",
+      "date": "Nov 2023",
+      "status": "Completed",
+      "role": "Java Developer",
+      "description": "Workforce management desktop system developed using Java Swing and MySQL database connectivity. Features dynamic unique employee ID generation, attendance logging, payroll calculation, and relational data management.",
+      "highlights": [
+        "Developed a responsive desktop management UI using Java Swing and MVC architecture.",
+        "Built automated unique employee ID generation algorithms for seamless records tracking.",
+        "Configured robust JDBC connectivity to MySQL for atomic transactional operations."
+      ],
+      "tags": [
+        "Java",
+        "Swing",
+        "MySQL",
+        "JDBC",
+        "Database Management",
+        "Desktop Application"
+      ],
+      "image": "https://raw.githubusercontent.com/Anubhx/Portfolio/main/portfolio/src/images/Employee.png",
+      "links": {
+        "github": "https://github.com/Anubhx/-EmployeeManagementSystem/tree/master",
+        "live_url": "https://github.com/Anubhx/-EmployeeManagementSystem/tree/master",
+        "behance": ""
+      }
+    }
+  ],
+  "publications": [
+    {
+      "id": "dark-patterns",
+      "title": "What are Dark Patterns and Ethical Design (UX)",
+      "date": "Feb 13, 2024",
+      "description": "An in-depth exploration of dark patterns in modern digital interfaces and how designers can embrace transparent, ethical UX design frameworks.",
+      "link": "https://medium.com/@anubhxv/what-are-dark-patterns-and-ethical-design-ux-ceb3346f565a",
+      "image": "https://miro.medium.com/v2/resize:fit:720/format:webp/0*RIo_n3KsrUdD8xf8.png",
+      "category": "uxui",
+      "tags": ["UX/UI Design", "Ethical Design", "Dark Patterns", "Usability"]
+    },
+    {
+      "id": "ai-vs-data-analysts",
+      "title": "AI vs Data Analysts in the World of Data Analysis",
+      "date": "Aug 28, 2023",
+      "description": "An analysis of how AI algorithms revolutionize pattern detection and how human data analysts and AI can synergize in data-driven decision-making.",
+      "link": "https://medium.com/@anubhxv/ai-vs-data-analysts-in-the-world-of-data-analysis-82f005b40b5e",
+      "image": "https://miro.medium.com/v2/resize:fit:720/format:webp/1*B3Y6selInjGZ9KbFyqO7fg.jpeg",
+      "category": "tech",
+      "tags": ["AI", "Data Analysis", "Machine Learning", "Technology"]
+    },
+    {
+      "id": "60-30-10-rule",
+      "title": "Unveiling the 60–30–10 Rule in UX/UI Design",
+      "date": "Jan 4, 2024",
+      "description": "A practical design guide on implementing the classic 60-30-10 interior design color balance rule into digital UI screens and design systems.",
+      "link": "https://medium.com/@anubhxv/unveiling-the-60-30-10-rule-in-ux-ui-design-5b7c16fa6e3f",
+      "image": "https://miro.medium.com/v2/resize:fit:720/format:webp/0*tMQNKkqpCPl6eD3S.jpg",
+      "category": "uxui",
+      "tags": ["UI/UX Design", "Color Theory", "Visual Hierarchy", "Design Systems"]
+    },
+    {
+      "id": "top-6-ux-case-studies",
+      "title": "Top 6 UX Case Studies That Redefined User Experiences",
+      "date": "Jan 6, 2024",
+      "description": "A curated breakdown of 6 landmark UX case studies that balanced user research, numerical metric validation, and elegant design execution.",
+      "link": "https://medium.com/@anubhxv/top-6-ux-case-studies-that-redefined-user-experiences-137cfe58d6a1",
+      "image": "https://miro.medium.com/v2/resize:fit:720/format:webp/0*ZS8bnIppAumy8sMv.jpg",
+      "category": "uxui",
+      "tags": ["UI/UX Design", "Case Studies", "Product Strategy"]
+    },
+    {
+      "id": "react-native-for-ux",
+      "title": "A Beginner’s Guide to React Native for UX Designers",
+      "date": "Feb 02, 2024",
+      "description": "Demystifying React Native for product designers to understand component hierarchies, flexbox layout styling, and design-to-code execution.",
+      "link": "https://anubhxv.medium.com/a-beginners-guide-to-react-native-for-ux-designers-55b268992e35",
+      "image": "https://miro.medium.com/v2/resize:fit:720/format:webp/1*Sjkbmpu_77dkrM5dO-Creg.png",
+      "category": "dev",
+      "tags": ["React Native", "UI/UX Design", "Mobile Development", "Design-to-Code"]
+    }
+  ],
+  "timeline": [
+    { "year": "2020", "milestone": "Started journey as a self-taught UX Designer exploring user-centered design" },
+    { "year": "2021", "milestone": "Admitted to B.Tech in CSE at UEM Kolkata; kicked off UI/UX freelance projects" },
+    { "year": "2022", "milestone": "Expanded freelancing across branding, mobile prototypes, and design systems" },
+    { "year": "2023", "milestone": "Completed UI/UX & Web Developer Internship at Vedantu; published UX Medium articles" },
+    { "year": "2024", "milestone": "Built Smart ATS Analyzer, PropertyPal, and advanced AI-integrated applications" },
+    { "year": "2025", "milestone": "Lead Designer for Ecstasia'25; joined LTIMindtree as UI/UX Designer & Software Engineer" },
+    { "year": "2026", "milestone": "Advanced Certificate in UI/UX with Agentic AI at IIT Madras Pravartak; shipping StyleSphere Nexus, CritiqueAI, & CompanyLens" }
+  ]
+}
