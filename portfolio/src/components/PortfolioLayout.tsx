@@ -1244,6 +1244,70 @@ function FigmaMark() {
   )
 }
 
+function ToolMark({ mark }: { mark: string }) {
+  if (mark === "figma") return <FigmaMark />
+  if (mark === "nextjs")
+    return (
+      <svg viewBox="0 0 180 180" width="58%" aria-hidden="true">
+        <mask id="mgn-nx" style={{ maskType: "alpha" }} maskUnits="userSpaceOnUse" x="0" y="0" width="180" height="180">
+          <circle cx="90" cy="90" r="90" fill="#000" />
+        </mask>
+        <g mask="url(#mgn-nx)">
+          <circle cx="90" cy="90" r="87" fill="#000" stroke="#fff" strokeWidth="6" />
+          <path d="M149.5 157.5 69.1 54H54v71.97h12.1V69.38l73.88 95.46a90.3 90.3 0 0 0 9.52-7.34Z" fill="url(#mgn-nx-g1)" />
+          <rect x="115" y="54" width="12" height="72" fill="url(#mgn-nx-g2)" />
+        </g>
+        <defs>
+          <linearGradient id="mgn-nx-g1" x1="109" y1="116.5" x2="144.5" y2="160.5" gradientUnits="userSpaceOnUse">
+            <stop stopColor="#fff" />
+            <stop offset="1" stopColor="#fff" stopOpacity="0" />
+          </linearGradient>
+          <linearGradient id="mgn-nx-g2" x1="121" y1="54" x2="120.8" y2="106.9" gradientUnits="userSpaceOnUse">
+            <stop stopColor="#fff" />
+            <stop offset="1" stopColor="#fff" stopOpacity="0" />
+          </linearGradient>
+        </defs>
+      </svg>
+    )
+  if (mark === "react")
+    return (
+      <svg viewBox="-11.5 -10.23 23 20.46" width="62%" aria-hidden="true">
+        <circle cx="0" cy="0" r="2.05" fill="#61dafb" />
+        <g stroke="#61dafb" strokeWidth="1.05" fill="none">
+          <ellipse rx="11" ry="4.2" />
+          <ellipse rx="11" ry="4.2" transform="rotate(60)" />
+          <ellipse rx="11" ry="4.2" transform="rotate(120)" />
+        </g>
+      </svg>
+    )
+  if (mark === "gemini")
+    return (
+      <svg viewBox="0 0 24 24" width="56%" aria-hidden="true">
+        <path
+          d="M12 0C12 6.627 6.627 12 0 12c6.627 0 12 5.373 12 12 0-6.627 5.373-12 12-12-6.627 0-12-5.373-12-12Z"
+          fill="url(#mgn-gem)"
+        />
+        <defs>
+          <linearGradient id="mgn-gem" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#4285f4" />
+            <stop offset="50%" stopColor="#9b72cb" />
+            <stop offset="100%" stopColor="#d96570" />
+          </linearGradient>
+        </defs>
+      </svg>
+    )
+  if (mark === "typescript")
+    return (
+      <svg viewBox="0 0 64 64" width="66%" aria-hidden="true">
+        <path
+          fill="#fff"
+          d="M12.5 28h19v4.8h-6.8V52h-5.4V32.8H12.5V28Zm23.4 20.2v-5.3c1.6 1.2 3.8 2 6.1 2 2.4 0 3.7-.9 3.7-2.2 0-1.3-1-1.9-4.1-3-4.3-1.5-6.6-3.5-6.6-6.9 0-4 3.2-6.9 8.1-6.9 2.6 0 4.8.6 6.4 1.5l-1.5 4.4c-1.4-.8-3.1-1.4-4.9-1.4-2.1 0-3.2.8-3.2 2 0 1.3 1.1 1.9 4.4 3.1 4.5 1.6 6.4 3.6 6.4 6.9 0 4.3-3.3 7.2-8.7 7.2-2.9 0-5.4-.7-7.1-1.8Z"
+        />
+      </svg>
+    )
+  return <>{mark}</>
+}
+
 function QRCode({ text }: { text: string }) {
   const g = React.useMemo(() => qrMatrix(text), [text])
   if (!g) return null
@@ -1844,7 +1908,7 @@ function Skills({ info, tools, toolNote, intro, skills, books, booksNote }: {
                   onBlur={() => setOn(-1)}
                   onClick={() => setOn(i)}
                 >
-                  {t.mark === "figma" ? <FigmaMark /> : t.mark}
+                  <ToolMark mark={t.mark} />
                 </button>
               ))}
               <PenMark kind="oval" seed={13} padX={6} padY={6} />
