@@ -117,8 +117,33 @@ export const anubhavPortfolio: PortfolioLayoutProps = {
   ],
   booksNote: "essays I've written on Medium",
 
-  projectsNote: "Four mobile & UX case studies — tap a phone to jump in",
+  projectsNote: "Five mobile & UX case studies — tap a phone to jump in",
   projects: [
+    {
+      name: "Sampoorn",
+      tagline: "One calm health vault for the whole family.",
+      kind: "UX Capstone · Health App · Expo",
+      year: "2026",
+      summary:
+        "A bilingual (EN / हिन्दी) family health vault for multi-generational Indian households. Built from 4 contextual interviews and moderated usability testing, with [Elder Mode 1.22x and 48dp targets], a *60-second clinical snapshot* shareable by QR, and calm-violet alerts instead of panic-red.",
+      challenge:
+        "Make chronic care and 7-minute OPD visits manageable for seniors and the caregivers who support them.",
+      note: "every usability finding shipped in the Expo build",
+      stats: [
+        { value: 4, label: "contextual interviews" },
+        { value: 748, label: "EN / HI string pairs" },
+        { value: 60, suffix: "s", label: "clinical snapshot" },
+      ],
+      images: [
+        "/images/sampoorn/home.png",
+        "/images/sampoorn/scan-verify.png",
+        "/images/sampoorn/clinical-snapshot.png",
+      ],
+      screens: ["ui", "ui", "ui"],
+      accent: "#1e3a6e",
+      tag: "Elder Mode + Hindi",
+      href: "https://www.behance.net/gallery/259870915/Sampoorn-health-app",
+    },
     {
       name: "FlowWise",
       tagline: "Offline-first money clarity with Gemini nudges.",
