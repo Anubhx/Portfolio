@@ -1,62 +1,50 @@
-# My Portfolio
+# Anubhav Raj — Portfolio
 
-Welcome to my portfolio on GitHub! This repository contains the source code for my personal portfolio, which showcases my skills, projects, and professional experiences as a web developer.
+Personal portfolio of **Anubhav Raj**, Product Designer & Design Engineer (Bengaluru, India), laid out like a printed portfolio marked up with a periwinkle pen.
 
-**Live Website:** [Visit My Portfolio](https://anubhavportfolio.vercel.app/)
+**Live site:** [anubhavportfolio.vercel.app](https://anubhavportfolio.vercel.app/)
 
+![Portfolio walkthrough](screenshots/portfolio-demo.gif)
 
-![Home](screenshots/home.png)
+> Full-quality 4K walkthrough (3840×2160): [screenshots/portfolio-demo-4k.mp4](screenshots/portfolio-demo-4k.mp4)
 
-## Table of Contents
-- Introduction
-- Features
-- Technologies Used
-- Installation
-- Usage
-- Contributing
-- License
+## What's in it
+- **Cover, Hello, Education, Skills** sheets with hand-drawn SVG notes, a scannable QR code to the résumé, and tool tiles (Figma, Next.js, React Native, Gemini AI, TypeScript).
+- **Five mobile & UX case studies**, each with real screens, animated stats and a Behance link:
+  - **Sampoorn** — bilingual family health vault with Elder Mode, 60-second clinical snapshot (UX capstone, 2026)
+  - **FlowWise** — offline-first fintech app, React Native + Expo
+  - **Zomato Group** — group food ordering, tested over 2 Maze rounds
+  - **SprintMart** — shared household carts for quick commerce
+  - **Language Talk** — speaking-first language learning app
+- **Web & Mac** builds: CleanerMac (Swift 6 / SwiftUI), Career Ledger (Next.js + FastAPI) and Clarity (RAG research assistant).
+- Fun facts, writing, and contact sheet.
 
-## Introduction
-My Portfolio is developed using React.js and serves as a digital platform to display my work and achievements. It features details about my background, presents my projects, and provides contact information.
+## Recent updates
+- Rebuilt the site from the old Create React App version to **Vite + React 19 + TypeScript + Tailwind v4 + GSAP**, now living in `portfolio/`.
+- Added real mobile and web/Mac case studies and an updated résumé.
+- Added official SVG logos for the tool tiles.
+- Added the **Sampoorn** health-app capstone case study with three screens and its Behance link.
+- Pinned `vite ^7.3.0` and configured Vercel to build the Vite app.
 
-## Features
-- **About Me:** A detailed introduction to my background, skills, and experiences.
-- **Projects:** Showcases my notable projects with descriptions, screenshots, and direct links.
-- **Skills:** Lists my technical abilities and areas of expertise.
-- **Resume:** Provides a downloadable link to my resume.
-- **Contact:** Includes a form to reach out to me with messages or inquiries.
+## Tech stack
+React 19 · TypeScript · Vite 7 · Tailwind CSS 4 · GSAP (ScrollTrigger, ScrollTo, MorphSVG) · deployed on Vercel.
 
-## Technologies Used
-- **React.js** - For building dynamic user interfaces.
-- **HTML5 & CSS3** - For structuring and styling web pages.
-- **JavaScript** - Adds interactivity to web applications.
-- **Styled-Components** - Used for styling applications within JavaScript code.
-- **Git** - Version control system for tracking changes.
-
-## Installation
-To set up this portfolio locally, follow these steps:
+## Run locally
 ```bash
-git clone https://github.com/Anubhx/Portfolio/.git
-
-cd anubhav-portfolio
+git clone https://github.com/Anubhx/Portfolio.git
+cd Portfolio/portfolio
 npm install
-npm start
+npm run dev
 ```
+Open the URL Vite prints (usually http://localhost:5173).
 
-Visit http://localhost:3000 in your browser to view the portfolio.
+## Edit the content
+All copy, projects and links live in `portfolio/src/data/anubhavPortfolio.ts`. To add a project, append an object to `projects` with its screens in `portfolio/public/images/<name>/`. The layout is in `portfolio/src/components/PortfolioLayout.tsx`.
 
-## Usage
-After installation, you can explore various sections like About Me, Projects, and Contact. Each section provides detailed information respective to its title.
-
-## Contributing
-Interested in contributing? Great! Here's how you can:
-
-fork the repository
+## Build
 ```bash
-git checkout -b feature-yourfeature
-git commit -m 'Add your feature'
-git push origin feature-yourfeature
-create a pull request
+npm run build   # type-check + production build into portfolio/dist
 ```
-License
-This project is open-sourced under the MIT License.
+
+## License
+MIT — see [LICENSE](LICENSE).
