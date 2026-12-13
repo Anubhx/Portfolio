@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#242426" />
+  <rect x="2.5" y="2.5" width="59" height="59" rx="13.5" stroke="#ecebe7" stroke-opacity="0.14" stroke-width="1.5" />
+  <!-- Serif A monogram in warm paper -->
+  <path
+    d="M31.6 15.5L18.2 46.5h4.8l3.5-8.4h11l3.6 8.4h5.1L32.8 15.5h-1.2zm-3.6 18.6l4-9.8 4.1 9.8H28z"
+    fill="#ecebe7"
+  />
+  <!-- Periwinkle pen swoosh underline -->
+  <path
+    d="M16 51.5c9.5-2.6 21.8-3 32-1.2"
+    stroke="#7d84ef"
+    stroke-width="3.2"
+    stroke-linecap="round"
+  />
+  <!-- 4-point periwinkle star -->
+  <path
+    d="M49.5 13l1.3 3.7 3.7 1.3-3.7 1.3-1.3 3.7-1.3-3.7-3.7-1.3 3.7-1.3 1.3-3.7z"
+    fill="#7d84ef"
+  />
+</svg>
