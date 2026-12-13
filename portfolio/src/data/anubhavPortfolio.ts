@@ -289,6 +289,21 @@ export const anubhavPortfolio: PortfolioLayoutProps = {
       githubHref: "https://github.com/Anubhx/Clarity",
       accent: "#6366f1",
     },
+    {
+      name: "Rootline",
+      kind: "Evidence-First Incident Copilot · Next.js & FastAPI",
+      year: "2026",
+      frame: "browser",
+      status: "Live demo",
+      media: "/images/web/rootline-demo.gif",
+      url: "rootline-byanubhav.vercel.app",
+      summary:
+        "Incident investigation copilot where every conclusion cites a real record and \"inconclusive\" is a valid answer. Code does the time correlation and arithmetic, a verifier rejects any claim without a real evidence ID, and write actions wait for a role-gated approval with an audit trail. Replays recorded runs on synthetic data.",
+      tags: ["Next.js 16", "FastAPI", "LangGraph", "Postgres + pgvector", "Playwright"],
+      liveHref: "https://rootline-byanubhav.vercel.app/",
+      githubHref: "https://github.com/Anubhx/Rootline",
+      accent: "#0f766e",
+    },
   ],
 
   factsNote: "the highlights in the margins",

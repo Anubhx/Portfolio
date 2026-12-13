@@ -16,7 +16,7 @@ Personal portfolio of **Anubhav Raj**, Product Designer & Design Engineer (Benga
   - **Zomato Group** — group food ordering, tested over 2 Maze rounds
   - **SprintMart** — shared household carts for quick commerce
   - **Language Talk** — speaking-first language learning app
-- **Web & Mac** builds: CleanerMac (Swift 6 / SwiftUI), Career Ledger (Next.js + FastAPI) and Clarity (RAG research assistant).
+- **Web & Mac** builds: CleanerMac (Swift 6 / SwiftUI), Career Ledger (Next.js + FastAPI), Clarity (RAG research assistant) and Rootline (evidence-first incident copilot, with a live replay demo).
 - Fun facts, writing, and contact sheet.
 
 ## Recent updates
