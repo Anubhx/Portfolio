@@ -117,7 +117,7 @@ export const anubhavPortfolio: PortfolioLayoutProps = {
   ],
   booksNote: "essays I've written on Medium",
 
-  projectsNote: "Five mobile & UX case studies — tap a phone to jump in",
+  projectsNote: "Four mobile & UX case studies — tap a phone to jump in",
   projects: [
     {
       name: "Sampoorn",
@@ -218,7 +218,7 @@ export const anubhavPortfolio: PortfolioLayoutProps = {
       tag: "28+ screens",
       href: "https://www.behance.net/gallery/256906947/Sprint-Mart",
     },
-    {
+    /* {
       name: "Language Talk",
       tagline: "Speak it before you're ready.",
       kind: "UX Case Study · Mobile App",
@@ -242,7 +242,7 @@ export const anubhavPortfolio: PortfolioLayoutProps = {
       accent: "#1c4a26",
       tag: "27 surveyed",
       href: "https://www.behance.net/gallery/228975237/Language-Talk-(-Language-learning-App-)",
-    },
+    }, */
   ],
 
   webTitle: "Web & Mac.",
