@@ -27,10 +27,15 @@
 // Phone screens are built here in markup around Unsplash photos; every
 // doodle, arrow and the QR code are drawn in this file as SVG.
 import * as React from "react"
+import { Link } from "react-router-dom"
 import gsap from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { ScrollToPlugin } from "gsap/ScrollToPlugin"
 import { MorphSVGPlugin } from "gsap/MorphSVGPlugin"
+import { Marked, PenMark, rand, r1, smoothPath } from "@/components/PenMarks"
+import type { Mark } from "@/components/PenMarks"
+
+export type { Mark }
 
 /* ------------------------------------------------------------------ types */
 
@@ -64,6 +69,7 @@ export type MgnProject = {
   tone?: "paper" | "night"
   /** A handwritten tag written above its phone on the Projects sheet. */
   tag?: string
+  slug?: string
   href?: string
 }
 
@@ -151,89 +157,6 @@ function clamp(v: number, a: number, b: number): number {
   return Math.min(b, Math.max(a, v))
 }
 
-/** Deterministic 0..1 noise, so pen marks look the same on every render. */
-function rand(seed: number): () => number {
-  let s = (Math.floor(seed * 9973) ^ 0x9e3779b9) >>> 0
-  return () => {
-    s = (s + 0x6d2b79f5) >>> 0
-    let t = s
-    t = Math.imul(t ^ (t >>> 15), t | 1)
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61)
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
-  }
-}
-
-function r1(n: number): string {
-  return (Math.round(n * 10) / 10).toString()
-}
-
-/** Catmull-Rom through the points, as cubic Béziers. */
-function smoothPath(pts: Pt[]): string {
-  if (pts.length < 2) return ""
-  let d = "M" + r1(pts[0][0]) + " " + r1(pts[0][1])
-  for (let i = 0; i < pts.length - 1; i++) {
-    const p0 = pts[i - 1] || pts[i]
-    const p1 = pts[i]
-    const p2 = pts[i + 1]
-    const p3 = pts[i + 2] || p2
-    const c1: Pt = [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6]
-    const c2: Pt = [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6]
-    d += "C" + r1(c1[0]) + " " + r1(c1[1]) + " " + r1(c2[0]) + " " + r1(c2[1]) + " " + r1(p2[0]) + " " + r1(p2[1])
-  }
-  return d
-}
-
-/** A hand-drawn loop around a w×h box: a bit more than one turn, never closed. */
-function ovalPath(w: number, h: number, seed: number): string {
-  const R = rand(seed)
-  const cx = w / 2
-  const cy = h / 2
-  const rx = Math.max(4, w / 2 - 3)
-  const ry = Math.max(4, h / 2 - 3)
-  const start = -2.5 + R() * 0.6
-  const sweep = Math.PI * 2 * (1.1 + R() * 0.08)
-  const n = 30
-  const pts: Pt[] = []
-  for (let i = 0; i <= n; i++) {
-    const t = i / n
-    const a = start + sweep * t
-    // the pen drifts inward as it comes round, so the ends overlap, not meet
-    const k = 1.04 - 0.09 * t + (R() - 0.5) * 0.03
-    pts.push([cx + Math.cos(a) * rx * k, cy + Math.sin(a) * ry * k + (t - 0.5) * 2])
-  }
-  return smoothPath(pts)
-}
-
-/** A quick underline with a short return stroke. */
-function underlinePath(w: number, h: number, seed: number): string {
-  const R = rand(seed)
-  const y = h - 4
-  const pts: Pt[] = []
-  const n = 8
-  for (let i = 0; i <= n; i++) pts.push([2 + ((w - 4) * i) / n, y + Math.sin(i * 1.3 + R() * 2) * 1.4 - i * 0.25])
-  const back = 0.35 + R() * 0.25
-  const end = pts[pts.length - 1]
-  // a tight turn at the end, then a short stroke back under the line
-  return (
-    smoothPath(pts) +
-    "Q" + r1(end[0] + 3) + " " + r1(end[1] + 1.5) + " " + r1(end[0] - 6) + " " + r1(y + 2.6) +
-    "L" + r1(w * (1 - back)) + " " + r1(y + 3.2 + R())
-  )
-}
-
-/** A loose rectangle whose corners overshoot, like a box drawn in two goes. */
-function boxPath(w: number, h: number, seed: number): string {
-  const R = rand(seed)
-  const j = () => (R() - 0.5) * 4
-  const o = 6
-  return (
-    "M" + r1(-o + j()) + " " + r1(2 + j()) + "L" + r1(w + o + j()) + " " + r1(j()) +
-    "M" + r1(w - 2 + j()) + " " + r1(-o + j()) + "L" + r1(w + j()) + " " + r1(h + o + j()) +
-    "M" + r1(w + o + j()) + " " + r1(h - 2 + j()) + "L" + r1(-o + j()) + " " + r1(h + j()) +
-    "M" + r1(2 + j()) + " " + r1(h + o + j()) + "L" + r1(j()) + " " + r1(-o + j())
-  )
-}
-
 /** A curved arrow from a to b, bent sideways by `bend` × its length. */
 function arrowPaths(a: Pt, b: Pt, bend: number, head = 9): { shaft: string; head: string } {
   const dx = b[0] - a[0]
@@ -287,23 +210,6 @@ function heartPath(cx: number, cy: number, r: number): string {
     "C" + p(-4, 6.5) + " " + p(-10, 3) + " " + p(-10, -2) +
     "C" + p(-10, -8) + " " + p(-2, -9) + " " + p(0, -3.5) + "Z"
   )
-}
-
-export type Mark = { text: string; mark: "" | "under" | "oval" }
-
-/** "plain *under* and [oval]" → runs. Unclosed markers stay literal. */
-function parseMarks(s: string): Mark[] {
-  const out: Mark[] = []
-  const re = /\*([^*]+)\*|\[([^\]]+)\]/g
-  let last = 0
-  let m: RegExpExecArray | null
-  while ((m = re.exec(s))) {
-    if (m.index > last) out.push({ text: s.slice(last, m.index), mark: "" })
-    out.push(m[1] != null ? { text: m[1], mark: "under" } : { text: m[2], mark: "oval" })
-    last = m.index + m[0].length
-  }
-  if (last < s.length) out.push({ text: s.slice(last), mark: "" })
-  return out
 }
 
 function formatCount(v: number, decimals: number): string {
@@ -564,7 +470,7 @@ const DEFAULT_PROJECTS: MgnProject[] = [
     kind: "UX/UI · Mobile app",
     year: "2025",
     summary:
-      "My first solo project: a dance-learning app designed from scratch. Instead of another video library, I mapped [how dancers actually rehearse] — count by count, mirrored, slowed down — and built the flow around *practising between classes*.",
+      "My first solo project: a dance-learning app designed from scratch. Instead of another video library, I mapped [how dancers actually rehearse] (count by count, mirrored, slowed down) and built the flow around *practising between classes*.",
     challenge: "Pick, learn and practise a choreography without a teacher in the room.",
     note: "tested with my old dance crew!",
     images: [U + "1547153760-18fc86324498", U + "1508700929628-666bc8bd84ea", U + "1518834107812-67b0b7c58434"],
@@ -578,7 +484,7 @@ const DEFAULT_PROJECTS: MgnProject[] = [
     kind: "UX research · Design sprint",
     year: "2025",
     summary:
-      "A self-care app from our bootcamp's final ten-day sprint. Interviews showed people [feel guilty when they miss a day], so Verde never counts what you skipped — it celebrates *small streaks* and suggests a softer plan.",
+      "A self-care app from our bootcamp's final ten-day sprint. Interviews showed people [feel guilty when they miss a day], so Verde never counts what you skipped; instead, it celebrates *small streaks* and suggests a softer plan.",
     challenge: "Keep people coming back without a single guilt-trip notification.",
     note: "my favourite insight came from interview #9",
     stats: [
@@ -611,7 +517,7 @@ const DEFAULT_PROJECTS: MgnProject[] = [
     kind: "E-commerce · Mobile app",
     year: "2024",
     summary:
-      "An e-commerce app that helps people shop *second-hand and sustainable* fashion. Shoppers wanted to buy consciously but didn't trust a stranger's wardrobe — clear [condition grades and repair notes] made the difference.",
+      "An e-commerce app that helps people shop *second-hand and sustainable* fashion. Shoppers wanted to buy consciously but didn't trust a stranger's wardrobe, so clear [condition grades and repair notes] made the difference.",
     challenge: "Build trust in second-hand clothes before anyone sees them in person.",
     stats: [
       { value: 6, label: "rounds of usability tests" },
@@ -628,7 +534,7 @@ const DEFAULT_PROJECTS: MgnProject[] = [
     kind: "Passion project · iOS",
     year: "2023",
     summary:
-      "Designers save inspiration everywhere and find it nowhere. Muse makes it easy to *save, sort and share* references, then [rediscover them by colour and mood] — so nobody loses the picture they saw last Tuesday.",
+      "Designers save inspiration everywhere and find it nowhere. Muse makes it easy to *save, sort and share* references, then [rediscover them by colour and mood], so nobody loses the picture they saw last Tuesday.",
     challenge: "Turn a chaotic camera roll into a moodboard you'd actually show a client.",
     note: "built the prototype in a weekend",
     images: [U + "1541961017774-22349e4a1262", U + "1579783902614-a3fb3927b6a5", U + "1513364776144-60967b0f800f"],
@@ -655,8 +561,8 @@ const DEFAULTS = {
   education: [
     { title: "UX/UI Design Bootcamp", place: "Ironhack, Paris", period: "2025" },
     { title: "Google UX Design Certificate", place: "Coursera", period: "2024" },
-    { title: "Erasmus — Études visuelles", place: "Université Paris 8", period: "2023", circled: true },
-    { title: "B.A. Multimedia Sciences & Technologies", place: "University of Udine", period: "2021 — 26", circled: true },
+    { title: "Erasmus · Études visuelles", place: "Université Paris 8", period: "2023", circled: true },
+    { title: "B.A. Multimedia Sciences & Technologies", place: "University of Udine", period: "2021 – 26", circled: true },
   ] as MgnEducation[],
   cvUrl: "https://example.com/aurelia-sorel-cv.pdf",
   cvNote: "my curriculum vitae",
@@ -689,7 +595,7 @@ const DEFAULTS = {
   booksNote: "my books about design",
   projectsNote: "Hard skills? You'll find them all in here",
   facts: [
-    { doodle: "guitar", text: "I play guitar — badly, but with feeling" },
+    { doodle: "guitar", text: "I play guitar (badly, but with feeling)" },
     { doodle: "dumbbell", text: "7am lifting is my best debugging time" },
     { doodle: "plane", text: "Lived in three countries before 25" },
     { doodle: "coffee", text: "Oat flat white, no sugar, every day" },
@@ -1052,55 +958,6 @@ function reducedMotion(): boolean {
 function photo(url: string, w: number): string {
   if (!/^https:\/\/images\.unsplash\.com\//.test(url) || url.includes("?")) return url
   return url + "?auto=format&fit=crop&w=" + w + "&q=72"
-}
-
-type MarkKind = "oval" | "under" | "box"
-
-/** A pen mark sized to its parent: an oval round it, a line under it, or a sketchy box. */
-function PenMark({ kind, seed = 1, padX = 10, padY = 6 }: { kind: MarkKind; seed?: number; padX?: number; padY?: number }) {
-  const ref = React.useRef(null as SVGSVGElement | null)
-  const [box, setBox] = React.useState({ w: 0, h: 0 })
-  useIso(() => {
-    const host = ref.current && ref.current.parentElement
-    if (!host) return
-    const measure = () => {
-      const w = host.offsetWidth
-      const h = host.offsetHeight
-      setBox((b) => (b.w === w && b.h === h ? b : { w, h }))
-    }
-    measure()
-    const ro = new ResizeObserver(measure)
-    ro.observe(host)
-    return () => ro.disconnect()
-  }, [])
-  const W = Math.max(1, box.w + padX * 2)
-  const H = Math.max(1, box.h + padY * 2)
-  const d =
-    kind === "oval" ? ovalPath(W, H, seed) : kind === "under" ? underlinePath(W, H, seed) : boxPath(box.w, box.h, seed)
-  const vb = kind === "box" ? -padX + " " + -padY + " " + W + " " + H : "0 0 " + W + " " + H
-  return (
-    <svg ref={ref} className="mgn-mark" aria-hidden="true" viewBox={vb} style={{ left: -padX, top: -padY, width: W, height: H }}>
-      <path className="mgn-draw" pathLength={1} d={d} />
-    </svg>
-  )
-}
-
-/** Text with *underlined* and [circled] phrases. */
-function Marked({ text, seed = 1 }: { text: string; seed?: number }) {
-  return (
-    <>
-      {parseMarks(text).map((m, i) =>
-        m.mark ? (
-          <span key={i} className="mgn-mk">
-            {m.text}
-            <PenMark kind={m.mark} seed={seed + i} padX={m.mark === "oval" ? 9 : 1} padY={m.mark === "oval" ? 4 : 7} />
-          </span>
-        ) : (
-          <React.Fragment key={i}>{m.text}</React.Fragment>
-        ),
-      )}
-    </>
-  )
 }
 
 /** Word-wrapped text split into masked characters for the rise-in. */
@@ -1558,7 +1415,7 @@ function Screen({ kind, p, shift }: { kind: MgnScreen; p: MgnProject; shift: num
 
 function Phone({ p, kind, shift = 0 }: { p: MgnProject; kind: MgnScreen; shift?: number }) {
   return (
-    <div className="mgn-phone" role="img" aria-label={p.name + " — " + kind + " screen"}>
+    <div className="mgn-phone" role="img" aria-label={p.name + " · " + kind + " screen"}>
       <div className="mgn-phone-body">
         <Screen kind={kind} p={p} shift={shift} />
         <span className="mgn-island" />
@@ -1687,7 +1544,7 @@ function Cover({ info, title, name, role, year, location, docLabel, inkTrail }: 
     <Sheet info={info} className="mgn-cover">
       <canvas ref={canvasRef} className="mgn-canvas" aria-hidden="true" />
       <div className="mgn-cover-in">
-        <h1 className="mgn-display mgn-title" aria-label={title + " — " + name + ", " + role}>
+        <h1 className="mgn-display mgn-title" aria-label={title + " · " + name + ", " + role}>
           {chars.map((c, i) => (
             <span key={i} className="mgn-l" aria-hidden="true">
               <span className="mgn-lc">
@@ -1731,7 +1588,7 @@ function Cover({ info, title, name, role, year, location, docLabel, inkTrail }: 
       </div>
       <div className="mgn-cover-meta">
         <span>
-          {location} — {year}
+          {location} · {year}
         </span>
         <span className="mgn-hint" aria-hidden="true">
           scroll
@@ -1889,7 +1746,7 @@ function Skills({ info, tools, toolNote, intro, skills, books, booksNote }: {
   info: SheetInfo; tools: MgnTool[]; toolNote: string; intro: string; skills: string[]; books: { title: string; color: string }[]; booksNote: string
 }) {
   const [on, setOn] = React.useState(-1)
-  const note = on >= 0 && tools[on] ? tools[on].name + (tools[on].note ? " — " + tools[on].note : "") : toolNote
+  const note = on >= 0 && tools[on] ? tools[on].name + (tools[on].note ? ": " + tools[on].note : "") : toolNote
   return (
     <Sheet info={info}>
       <div className="mgn-skills">
@@ -2132,7 +1989,7 @@ function WebMacSheet({
                   {cur.frame === "browser" ? (
                     <div className="mgn-win-url">{cur.url || cur.name}</div>
                   ) : (
-                    <div className="mgn-win-title">{cur.name} — macOS</div>
+                    <div className="mgn-win-title">{cur.name} · macOS</div>
                   )}
                 </div>
                 <div className="mgn-win-body">
@@ -2226,7 +2083,7 @@ function Case({ info, p, i, flip }: { info: SheetInfo; p: MgnProject; i: number;
           <div className="mgn-eyebrow mgn-hand" data-ink>
             <span className="mgn-write">
               {pad2(i + 1)}
-              {meta ? " — " + meta : ""}
+              {meta ? " · " + meta : ""}
             </span>
           </div>
           <Heading text={p.name} seed={40 + i} className="mgn-case-title" />
@@ -2258,7 +2115,15 @@ function Case({ info, p, i, flip }: { info: SheetInfo; p: MgnProject; i: number;
               ))}
             </div>
           )}
-          {p.href && (
+          {p.slug ? (
+            <Link className="mgn-visit" to={`/work/${p.slug}`}>
+              see the full case study
+              <svg viewBox="0 0 34 16" className="mgn-ink" aria-hidden="true">
+                <path d="M2 9c8-3 18-3 29-1" />
+                <path d="M25 3l6 5-6 5" />
+              </svg>
+            </Link>
+          ) : p.href ? (
             <a className="mgn-visit" href={p.href} target="_blank" rel="noreferrer">
               see the full case study
               <svg viewBox="0 0 34 16" className="mgn-ink" aria-hidden="true">
@@ -2266,7 +2131,7 @@ function Case({ info, p, i, flip }: { info: SheetInfo; p: MgnProject; i: number;
                 <path d="M25 3l6 5-6 5" />
               </svg>
             </a>
-          )}
+          ) : null}
         </div>
         <div className="mgn-trio">
           {trio.map((k, slot) => (
@@ -2465,7 +2330,7 @@ function Chrome({ year, docLabel, name, items, secRef, onJump }: {
             ))}
           </ol>
           <div className="mgn-index-foot">
-            {docLabel} — {name}
+            {docLabel} · {name}
           </div>
         </nav>
       </div>
@@ -2762,6 +2627,20 @@ export default function PortfolioLayout(props: PortfolioLayoutProps) {
       mm.revert()
     }
   }, [animKey])
+
+  // Restore scroll when returning via "Back to all work" (#case-0, etc.)
+  React.useEffect(() => {
+    const hash = window.location.hash
+    if (!hash) return
+    const timer = window.setTimeout(() => {
+      const target = document.getElementById(hash.slice(1))
+      if (target) {
+        target.scrollIntoView({ behavior: "auto", block: "start" })
+        ScrollTrigger.refresh()
+      }
+    }, 80)
+    return () => window.clearTimeout(timer)
+  }, [])
 
   const style = {
     "--mgn-paper": colors.paper,

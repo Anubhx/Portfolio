@@ -22,7 +22,7 @@ export const anubhavPortfolio: PortfolioLayoutProps = {
   ],
   greeting: "Namaste.",
   bio:
-    "Product-minded UI/UX Designer & Design Engineer simplifying *B2B SaaS, data-dense enterprise dashboards*, and mobile field workflows across logistics, quick-commerce, and operations. Currently designing across 4 enterprise domains at [LTIMindtree] in Bengaluru — cutting handoff revisions by 35% with tokenized Figma systems.",
+    "Product-minded UI/UX Designer & Design Engineer simplifying *B2B SaaS, data-dense enterprise dashboards*, and mobile field workflows across logistics, quick-commerce, and operations. Currently designing across 4 enterprise domains at [LTIMindtree] in Bengaluru, cutting handoff revisions by 35% with tokenized Figma systems.",
 
   educationIntro:
     "Computer science foundations, sharpened by *human-centered design* and agentic AI.",
@@ -117,7 +117,7 @@ export const anubhavPortfolio: PortfolioLayoutProps = {
   ],
   booksNote: "essays I've written on Medium",
 
-  projectsNote: "Four mobile & UX case studies — tap a phone to jump in",
+  projectsNote: "Four mobile & UX case studies. Tap a phone to jump in",
   projects: [
     {
       name: "Sampoorn",
@@ -142,7 +142,7 @@ export const anubhavPortfolio: PortfolioLayoutProps = {
       screens: ["ui", "ui", "ui"],
       accent: "#1e3a6e",
       tag: "Elder Mode + Hindi",
-      href: "https://www.behance.net/gallery/259870915/Sampoorn-health-app",
+      slug: "sampoorn",
     },
     {
       name: "FlowWise",
@@ -166,7 +166,7 @@ export const anubhavPortfolio: PortfolioLayoutProps = {
       screens: ["ui", "ui", "ui"],
       accent: "#6366f1",
       tag: "60fps native",
-      href: "https://www.behance.net/gallery/247562999/Flow-Wise-Case-Study",
+      slug: "flowwise",
     },
     {
       name: "Zomato Group",
@@ -191,7 +191,7 @@ export const anubhavPortfolio: PortfolioLayoutProps = {
       screens: ["ui", "ui", "ui"],
       accent: "#e23744",
       tag: "Maze tested",
-      href: "https://www.behance.net/gallery/250727725/Zomato-Group-Order",
+      slug: "zomato-group",
     },
     {
       name: "SprintMart",
@@ -216,7 +216,7 @@ export const anubhavPortfolio: PortfolioLayoutProps = {
       screens: ["ui", "ui", "ui"],
       accent: "#10b981",
       tag: "28+ screens",
-      href: "https://www.behance.net/gallery/256906947/Sprint-Mart",
+      slug: "sprintmart",
     },
     /* {
       name: "Language Talk",
@@ -224,7 +224,7 @@ export const anubhavPortfolio: PortfolioLayoutProps = {
       kind: "UX Case Study · Mobile App",
       year: "2023",
       summary:
-        "Most language apps teach words, not the nerve to say them out loud. Backed by a 27-response survey and 1:1 interviews, I designed a structured learning app around [a private AI conversation partner] — pairing safe, non-judgmental feedback with *visible daily streaks*.",
+        "Most language apps teach words, not the nerve to say them out loud. Backed by a 27-response survey and 1:1 interviews, I designed a structured learning app around [a private AI conversation partner], pairing safe, non-judgmental feedback with *visible daily streaks*.",
       challenge:
         "Build a judgment-free place to practice speaking out loud before ever facing a real person.",
       note: "100% of respondents wanted conversation practice",
@@ -268,7 +268,7 @@ export const anubhavPortfolio: PortfolioLayoutProps = {
       frame: "browser",
       status: "Local · Pre-release",
       media: "/images/web/career-ledger-demo.gif",
-      url: "localhost:3000 — Career Ledger",
+      url: "localhost:3000 · Career Ledger",
       summary:
         "Evidence-grounded career operations workspace: one verified fact library, role variants, deterministic claim-validated 1-page LaTeX resumes, explainable 6-factor job matching, and an explicit human-approval gate on every submission.",
       tags: ["Next.js", "FastAPI", "SQLite", "Tectonic LaTeX", "Playwright"],
