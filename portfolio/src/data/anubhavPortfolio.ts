@@ -275,21 +275,6 @@ export const anubhavPortfolio: PortfolioLayoutProps = {
       accent: "#7d84ef",
     },
     {
-      name: "Clarity",
-      kind: "Multi-Doc RAG Design Research Assistant · Next.js 14",
-      year: "2025",
-      frame: "browser",
-      status: "Live",
-      media: "/images/web/clarity.png",
-      url: "withclarity.vercel.app",
-      summary:
-        "RAG-powered design research assistant for querying PRDs, user notes, and competitive analyses in natural language. Surfaces cited answers, contradiction detection, and PRD gap checks backed by Supabase pgvector, DeepSeek, and Gemini.",
-      tags: ["Next.js 14", "Supabase pgvector", "DeepSeek", "Gemini", "Clerk"],
-      liveHref: "https://withclarity.vercel.app/",
-      githubHref: "https://github.com/Anubhx/Clarity",
-      accent: "#6366f1",
-    },
-    {
       name: "Rootline",
       kind: "Evidence-First Incident Copilot · Next.js & FastAPI",
       year: "2026",
