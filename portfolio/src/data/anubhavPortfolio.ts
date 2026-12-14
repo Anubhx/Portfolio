@@ -304,6 +304,21 @@ export const anubhavPortfolio: PortfolioLayoutProps = {
       githubHref: "https://github.com/Anubhx/Rootline",
       accent: "#0f766e",
     },
+    {
+      name: "Contrast",
+      kind: "Design & Accessibility Auditor · Next.js 14",
+      year: "2025",
+      frame: "browser",
+      status: "Live",
+      media: "/images/web/contrast-demo.gif",
+      url: "getcontrast.vercel.app",
+      summary:
+        "Public web tool that audits any live URL for design quality and WCAG accessibility compliance. Returns a scored, shareable report covering color contrast, typography consistency, alt-text coverage, and spacing without burying designers in developer jargon.",
+      tags: ["Next.js 14", "Supabase", "Tailwind CSS", "Framer Motion", "Axe Core"],
+      liveHref: "https://getcontrast.vercel.app",
+      githubHref: "https://github.com/Anubhx/Contrast",
+      accent: "#6366f1",
+    },
   ],
 
   factsNote: "the highlights in the margins",

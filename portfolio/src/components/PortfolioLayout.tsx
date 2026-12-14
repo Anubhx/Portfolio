@@ -1022,6 +1022,7 @@ const CSS = `
 .mgn-win-url{flex:1;font-size:11.5px;color:rgba(255,255,255,.68);background:rgba(255,255,255,.06);border-radius:6px;padding:3px 10px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mgn-win-title{flex:1;font-size:12px;color:rgba(255,255,255,.72);text-align:center;margin-right:42px}
 .mgn-win-body{position:relative;aspect-ratio:16/10;background:#0d0e11;overflow:hidden}
+.mgn-win-body a{display:block;width:100%;height:100%;cursor:pointer}
 .mgn-win-body img{width:100%;height:100%;object-fit:cover;object-position:top}
 .mgn-win-cap{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;font-size:12px;color:rgba(255,255,255,.72);background:#18181c;border-top:1px solid rgba(255,255,255,.07)}
 @container (max-width:860px){
@@ -2136,7 +2137,18 @@ function WebMacSheet({
                 </div>
                 <div className="mgn-win-body">
                   {cur.media ? (
-                    <img src={cur.media} alt={cur.name + " preview"} loading="lazy" />
+                    (cur.liveHref || cur.githubHref) ? (
+                      <a
+                        href={cur.liveHref || cur.githubHref}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label={`Open ${cur.name} in a new tab`}
+                      >
+                        <img src={cur.media} alt={cur.name + " preview"} loading="lazy" />
+                      </a>
+                    ) : (
+                      <img src={cur.media} alt={cur.name + " preview"} loading="lazy" />
+                    )
                   ) : (
                     <div
                       style={{
