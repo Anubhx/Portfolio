@@ -304,6 +304,21 @@ export const anubhavPortfolio: PortfolioLayoutProps = {
       githubHref: "https://github.com/Anubhx/Contrast",
       accent: "#6366f1",
     },
+    {
+      name: "Syntra",
+      kind: "Human-Approved Multi-Agent Workspace · React & FastAPI",
+      year: "2026",
+      frame: "browser",
+      status: "Live",
+      media: "/images/web/syntra-demo.gif",
+      url: "syntrabyanubhav.vercel.app",
+      summary:
+        "Four AI agents plan, research, review and write up a goal, and by default medium and high-risk actions wait for a person to approve, edit, send back or reject. Agents hand each other typed messages, every step lands in an activity log, and each decision is saved with the run.",
+      tags: ["React", "TypeScript", "FastAPI", "Gemini", "Postgres", "Clerk"],
+      liveHref: "https://syntrabyanubhav.vercel.app/",
+      githubHref: "https://github.com/Anubhx/Syntra",
+      accent: "#2a45c4",
+    },
   ],
 
   factsNote: "the highlights in the margins",
