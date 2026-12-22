@@ -9,6 +9,8 @@ export type CaseStudyImage = {
   alt: string;
   caption?: string;
   aspectRatio?: string;
+  /** Phone screenshot with its own rounded, transparent corners */
+  phone?: boolean;
   width?: number;
   height?: number;
   /** Mark true when this slot holds a stand-in or existing screen awaiting a dedicated asset */
@@ -40,6 +42,8 @@ export type CaseStudyIteration = {
   why: string;
   before?: CaseStudyImage;
   after?: CaseStudyImage;
+  /** Badges above the two images. Default: before and after testing */
+  compareLabels?: [string, string];
 };
 
 export type CaseStudyTokenSwatch = {

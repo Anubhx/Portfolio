@@ -19,7 +19,7 @@ function ZoomableImage({
     <figure className={`cs-figure ${className}`}>
       <button
         type="button"
-        className="cs-zoom-btn"
+        className={`cs-zoom-btn ${image.phone ? "cs-zoom-btn-phone" : ""}`}
         onClick={() => onZoom(image)}
         aria-label={`Zoom image: ${image.alt}`}
       >
@@ -383,13 +383,13 @@ export function CaseStudySections({
                     <div className="cs-iter-compare">
                       {it.before && (
                         <div className="cs-iter-col">
-                          <span className="cs-hand cs-iter-badge">Before testing</span>
+                          <span className="cs-hand cs-iter-badge">{it.compareLabels?.[0] ?? "Before testing"}</span>
                           <ZoomableImage image={it.before} onZoom={onZoom} />
                         </div>
                       )}
                       {it.after && (
                         <div className="cs-iter-col">
-                          <span className="cs-hand cs-iter-badge cs-iter-after">After iteration</span>
+                          <span className="cs-hand cs-iter-badge cs-iter-after">{it.compareLabels?.[1] ?? "After iteration"}</span>
                           <ZoomableImage image={it.after} onZoom={onZoom} />
                         </div>
                       )}

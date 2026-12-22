@@ -243,7 +243,7 @@ export default function CaseStudyPage() {
           <div className="cs-hero-media">
             <button
               type="button"
-              className="cs-zoom-btn"
+              className={`cs-zoom-btn ${cs.coverImage.phone ? "cs-zoom-btn-phone" : ""}`}
               onClick={() => setZoomImage(cs.coverImage)}
               aria-label={`Zoom cover screen: ${cs.coverImage.alt}`}
             >
